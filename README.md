@@ -8,6 +8,9 @@ Two companies — Atlon (the acquirer) and SportsBar (the acquired) — each bri
 🏛️ Architecture
 The pipeline follows the Medallion Architecture pattern:
 
+<p align="center">
+  <img src="Architecture.jpg" alt="Medallion Architecture: Raw Data (S3) → Bronze → Silver → Gold → BI Dashboard + Genie" width="700">
+</p>
 
 Bronze — Raw data ingested as-is from Amazon S3
 Silver — Cleaned, deduplicated, and schema-conformed data across both source systems
