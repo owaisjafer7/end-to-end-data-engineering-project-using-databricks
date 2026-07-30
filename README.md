@@ -14,16 +14,17 @@ Raw Data (S3)
      │
      ▼
 ┌─────────────┐      ┌─────────────┐      ┌─────────────┐
-│   BRONZE    │  ───▶ │   SILVER    │  ───▶ │    GOLD     │
-│  Raw Ingest │      │ Cleaned &   │      │ Business-    │
-│             │      │ Conformed   │      │ Ready Tables │
+│   BRONZE    │  ───▶│   SILVER    │ ───▶ │    GOLD     │
+│  Raw Ingest │      │ Cleaned &   │      │ Business-   │
+│             │      │ Conformed   │      │ Ready Tables│
 └─────────────┘      └─────────────┘      └─────────────┘
                                                    │
                                                    ▼
                                     ┌───────────────────────────┐
-                                    │  BI Dashboard + Genie      │
-                                    │  (Stakeholder Reporting)   │
+                                    │  BI Dashboard + Genie     │
+                                    │  (Stakeholder Reporting)  │
                                     └───────────────────────────┘
+                                    
 Bronze — Raw data ingested as-is from Amazon S3
 Silver — Cleaned, deduplicated, and schema-conformed data across both source systems
 Gold — Business-ready, denormalized tables optimized for analytics and reporting
